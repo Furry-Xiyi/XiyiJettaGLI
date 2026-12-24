@@ -1,0 +1,7 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "metalness_emissive_roughness": "mirror_signal_on_mer",
+    "color": "mirror_signal_on"
+  }
+}

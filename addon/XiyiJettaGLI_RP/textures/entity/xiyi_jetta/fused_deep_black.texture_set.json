@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "fused_deep_black",
+    "metalness_emissive_roughness": "fused_mer",
+    "normal": "fused_normal"
+  }
+}
