@@ -25,6 +25,6 @@ Noncommercial use only. Changes include conversion to Bedrock geometry, reduced 
 [Release v2026.1222.50](../../releases/tag/v2026.1222.50)
 
 - `XiyiJetta-GLI-2025-Extension-2026.1222.50.mcaddon` — SHA-256 `c17cc9d26a845fe307b5b423d52a8d8e46df0f05f997ff16c5af7c0f091c23f8`
-- `惜忆载具：大众桑塔纳2000与捷达2025 2026.1222.145-50.mcaddon` — SHA-256 `b488c31100611ac63714992690c00c4cb2a6a4f72af65c7df448b423227660b8`
+- `XiyiVehicles-Santana-Jetta-2026.1222.145-50.mcaddon` — SHA-256 `b488c31100611ac63714992690c00c4cb2a6a4f72af65c7df448b423227660b8`
 
 V171 editable game-texture preview is in source. Combined release is an aggregation of independent packs; the vehicle core remains separately licensed under GPL-3.0-only. Jetta art remains CC BY-NC-SA 4.0 and noncommercial.
