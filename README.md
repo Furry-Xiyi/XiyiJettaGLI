@@ -4,8 +4,8 @@
 
 ## 安装
 
-- 当前扩展：2026.1222.50，安装 `dist` 中的 mcaddon 文件。
-- 需要桑塔纳/载具主包 **2026.1222.145**，不重复打包主包脚本。
+- 当前扩展：2026.1224.1，安装 `dist` 中的 mcaddon 文件。
+- 需要桑塔纳/载具主包 **2026.1224.1**，不重复打包主包脚本。
 - `addon`：行为包和资源包；`source`：可编辑 Blockbench 模型。
 
 本版修复车身第一轮接缝、法线与尾灯贯通；静态校验通过，实际游戏效果仍需验收。
@@ -20,11 +20,11 @@ https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 Noncommercial use only. Changes include conversion to Bedrock geometry, reduced and rebuilt geometry, UV edits, interior and light rigging, and material/texture baking. Retain original attribution and license; no commercial use or incompatible relicensing without permission. The independent XiyiSantana vehicle core is not included.
 
-## Latest verified package / 最新验证包
+## Latest package / 最新发布包
 
-[Release v2026.1222.50](../../releases/tag/v2026.1222.50)
+[Release v2026.1224.1](../../releases/tag/v2026.1224.1)
 
-- `XiyiJetta-GLI-2025-Extension-2026.1222.50.mcaddon` — SHA-256 `c17cc9d26a845fe307b5b423d52a8d8e46df0f05f997ff16c5af7c0f091c23f8`
-- `XiyiVehicles-Santana-Jetta-2026.1222.145-50.mcaddon` — SHA-256 `b488c31100611ac63714992690c00c4cb2a6a4f72af65c7df448b423227660b8`
+- `XiyiJetta-GLI-2025-Extension-2026.1224.1.mcaddon` — SHA-256 `2db7e32fed2f2710e7f9d061e2a501cc00427b7585dca963301a57cd09c0d516`
+- `XiyiVehicles-Santana-Jetta-2026.1224.1.mcaddon` — SHA-256 `5ae0c6ab94030ce3b1262d3ba2029e0424a44db1e80565a2ad153506c9bc5131`
 
-V171 editable game-texture preview is in source. Combined release is an aggregation of independent packs; the vehicle core remains separately licensed under GPL-3.0-only. Jetta art remains CC BY-NC-SA 4.0 and noncommercial.
+V171 editable game-texture preview: source. The combined package aggregates separately licensed GPL-3.0-only core and CC BY-NC-SA 4.0 Jetta extension (noncommercial).
