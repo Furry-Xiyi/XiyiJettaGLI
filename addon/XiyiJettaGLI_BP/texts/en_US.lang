@@ -1,0 +1,8 @@
+pack.name=Xiyi Vehicles Extension: 2025 Volkswagen Jetta GLI · BP
+pack.description=Requires Xiyi Vehicles core 2026.1222.118; assets and vehicle data only.
+entity.xiyi_jetta:gli_2025.name=Volkswagen Jetta GLI 2025
+item.xiyi_jetta:gli_badge.name=Spawn Volkswagen Jetta GLI 2025
+
+action.hint.exit.xiyi_jetta:gli_2025=Open door to exit
+
+item.xiyi_jetta:gli_key.name=Volkswagen Jetta GLI Remote Key

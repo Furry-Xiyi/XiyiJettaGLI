@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "XiyiJettaGLI",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "jetta_gli_badge": {
+      "textures": "textures/items/jetta_gli_badge"
+    },
+    "jetta_gli_key": {
+      "textures": "textures/items/jetta_gli_key"
+    }
+  }
+}

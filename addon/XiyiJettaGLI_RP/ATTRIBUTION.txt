@@ -1,0 +1,8 @@
+2025 Volkswagen Jetta GLI — noncommercial low-poly preview
+Original model: Ddiaz Design
+Source: https://sketchfab.com/3d-models/2025-volkswagen-jetta-gli-3708a8c3ccd84b7299ab294b33ec3f22
+License: CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/
+Adaptation: mesh decimation, source scale restored, original hierarchy maintained.
+317,714 -> 36,657 triangles; 158 mesh objects, 40 materials, all 34 embedded images verified byte-identical.
+This is a 3D preview and not a Minecraft add-on; no driving logic, game collision boxes, animation validation or Bedrock runtime testing.
+The derivative remains CC BY-NC-SA 4.0. Do not relicense or use commercially without separate permission from the rightsholder.
